@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - CI Node.js runtime (`.nvmrc`) updated from 24 to 26.
 - Updated npm dev dependencies: `ajv` 8.18.0 → 8.20.0, `glob` 11.1.0 → 15.0.3.
+- Updated `glob` 15.0.3 → 15.0.5 (transitive `minimatch` 11.0.12 → 11.0.13, `brace-expansion` 5.1.4 → 5.1.5, `path-scurry` 4.1.1 → 4.1.2).
 
 ### Deprecated
 
